@@ -5,9 +5,9 @@
 * Rahma Mosaad Ibrahim (Team Leader) — `TBD`
 * Rodina Abd El-Ghaffar Mohamed Soliman — `TBD`
 * Omnia Ali Mohamed Mahmoud Shaqran — `@oaly967-hue`
-* Omnia Magdy Taha Mohamed — `TBD`
+* Omnia Magdy Taha Mohamed — `omnia-magdy`
 * Heba Mahmoud Ahmed Mohamed — `TBD`
-* Rawda Ahmed Mohamed Saber — `TBD`
+* Rawda Ahmed Mohamed Saber — `Rawda-Ahmed2`
 * **Course:** SCx61 Distributed Computing, BFCAI Benha University, Fall 2026
 
 ## The Problem
