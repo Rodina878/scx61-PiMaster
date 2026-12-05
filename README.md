@@ -3,7 +3,7 @@
 
 ## Team
 * Rahma Mosaad Ibrahim (Team Leader) — `TBD`
-* Rodina Abd El-Ghaffar Mohamed Soliman — `TBD`
+* Rodina Abd El-Ghaffar Mohamed Soliman — ``Rodina878``
 * Omnia Ali Mohamed Mahmoud Shaqran — `@oaly967-hue`
 * Omnia Magdy Taha Mohamed — `omnia-magdy`
 * Heba Mahmoud Ahmed Mohamed — `TBD`
