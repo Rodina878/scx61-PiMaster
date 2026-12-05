@@ -2,7 +2,7 @@
 
 | Name | GitHub Handle | Owned Parts / Files | Contribution % |
 | :--- | :--- | :--- | :---: |
-| Rahma Mosaad Ibrahim (Team Leader) | `TBD` | Project coordination, Final review, LinkedIn post & README | 18% |
+| Rahma Mosaad Ibrahim (Team Leader) | `Rahma236` | Project coordination, Final review, LinkedIn post & README | 18% |
 | Rodina Abd El-Ghaffar Mohamed Soliman | `Rodina878` | Docker cluster setup (`Dockerfile`, `docker-compose.yml`) | 17% |
 | Omnia Ali Mohamed Mahmoud Shaqran | `@oaly967-hue` | Repo setup, Serial baseline (`src/serial/`) | 17% |
 | Omnia Magdy Taha Mohamed | `omnia-magdy` | Static MPI implementation (`src/distributed/`) | 16% |
