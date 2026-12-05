@@ -2,7 +2,7 @@
 # Pi Masters — Distributed Monte Carlo Estimation of π with Dynamic Load Balancing
 
 ## Team
-* Rahma Mosaad Ibrahim (Team Leader) — `TBD`
+* Rahma Mosaad Ibrahim (Team Leader) — `Rahma236`
 * Rodina Abd El-Ghaffar Mohamed Soliman — ``Rodina878``
 * Omnia Ali Mohamed Mahmoud Shaqran — `@oaly967-hue`
 * Omnia Magdy Taha Mohamed — `omnia-magdy`
