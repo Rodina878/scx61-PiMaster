@@ -1,0 +1,7 @@
+Serial Baseline
+===============
+Samples:       10,000,000
+Estimated Pi:  3.14130400
+Actual Pi:     3.14159265
+Absolute Err:  2.88653590e-04
+Elapsed Time:  0.4793 s

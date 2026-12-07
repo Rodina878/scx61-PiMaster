@@ -1,0 +1,56 @@
+﻿name: scx61-pimaster
+
+services:
+  node0:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    hostname: node0
+    networks:
+      - clusternet
+    ports:
+      - "2222:22"
+    healthcheck:
+      test: ["CMD-SHELL", "ssh-keyscan -T 2 127.0.0.1 2>/dev/null | grep -q 'ssh-ed25519'"]
+      interval: 20s
+      timeout: 2s
+      retries: 3
+      start_period: 5s
+
+  node1:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    hostname: node1
+    networks:
+      - clusternet
+    healthcheck:
+      test: ["CMD-SHELL", "ssh-keyscan -T 2 127.0.0.1 2>/dev/null | grep -q 'ssh-ed25519'"]
+      interval: 20s
+      timeout: 2s
+      retries: 3
+      start_period: 5s
+    depends_on:
+      node0:
+        condition: service_healthy
+
+  node2:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    hostname: node2
+    networks:
+      - clusternet
+    healthcheck:
+      test: ["CMD-SHELL", "ssh-keyscan -T 2 127.0.0.1 2>/dev/null | grep -q 'ssh-ed25519'"]
+      interval: 20s
+      timeout: 2s
+      retries: 3
+      start_period: 5s
+    depends_on:
+      node0:
+        condition: service_healthy
+
+networks:
+  clusternet:
+    driver: bridge
